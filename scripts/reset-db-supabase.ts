@@ -9,7 +9,7 @@
  * ⚠️  IRREVERSÍVEL — use com cuidado!
  */
 
-import { PrismaClient } from "@prisma/client";
+import { PrismaClient } from "@/lib/prisma-scripts";
 import { createClient } from "@supabase/supabase-js";
 
 const prisma = new PrismaClient();
